@@ -19,7 +19,7 @@ export const products = [
   {
     id: 3,
     name: "Signature Hoodie",
-    price: "120.00",
+    price: "100.0",
     color: "Heather Black",
     imageUrl: "https://cdn.shopify.com/s/files/1/0066/0360/4086/files/ca3ab271b6ef4bdb97a3c7400bed01d2.webp?v=1732151673",
     soldOut: true
